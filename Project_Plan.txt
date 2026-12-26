@@ -1,0 +1,7 @@
+PMO Project Plan
+
+1. Review inventory.
+2. Track project assets.
+3. Update status regularly.
+4. Monitor project progress.
+5. Maintain project documentation.

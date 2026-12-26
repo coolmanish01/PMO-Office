@@ -13,3 +13,7 @@
 - Maintain updated project asset information.
 - Review inventory regularly.
 - Track project status and availability.
+
+| PMO-004 | Project Plan | Documentation | Active |
+
+| PMO-004 | Project Plan | Documentation | Active |
